@@ -407,3 +407,5 @@ If you want, I can also generate:
 - a `.env.example` for backend/frontend
 - a production-ready deployment section (Docker + Nginx + systemd)
 - a concise contributor guide (`CONTRIBUTING.md`)
+
+Project write-up: https://www.samcodeman.com/work/gatekeep
